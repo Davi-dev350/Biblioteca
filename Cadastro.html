@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="inicial.css">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="imagens/iconesuperio.png">
+</head>
+<body>
+        <div class="lado-direito">
+            <nav class="menu-superior">
+                <ul>
+                    <li><a href="index.html"><img src="imagens/azul.png" class="icone">Todos</a></li>
+                    <li><a href="emprestado.html"><img src="imagens/amarelo.png" class="icone">Emprestado</a></li>
+                    <li><a href="disponivel.html"><img src="imagens/nulo.png" class="icone">Disponivel</a></li>
+                    <li><a href="indisponivel.html"><img src="imagens/vermelho.png" class="icone">Indisponível</a></li>
+                </ul>
+            </nav>
+            </div>
+    <div class="container_form">
+
+    <h1>Formulário de Cadastro</h1>
+
+    <form id="formCadastro">
+    <div class="form_grupo">
+        <label>Nome</label>
+        <input type="text" class="form_input" placeholder="Nome">
+    </div>
+
+    <div class="form_grupo">
+        <label>Email</label>
+        <input type="email" class="form_input" placeholder="Email@email.com">
+    </div>
+
+    <div class="form_grupo">
+        <label>Data de Nascimento</label>
+        <input type="date" class="form_input">
+    </div>
+
+    <div class="form_grupo">
+        <label class="legenda">Sexo:</label>
+
+    <label class="radio_label">
+        <input type="radio" name="sexo" class="form_new_input">
+        <span class="radio_new_btn"></span>
+        Masculino
+    </label>
+
+    <label class="radio_label">
+        <input type="radio" name="sexo" class="form_new_input">
+        <span class="radio_new_btn"></span>
+        Feminino
+    </label>
+
+    <label class="radio_label">
+        <input type="radio" name="sexo" class="form_new_input">
+        <span class="radio_new_btn"></span>
+       Outro
+    </label>
+
+        <script>
+    const radios = document.querySelectorAll('input[name="sexo"]');
+
+    radios.forEach(radio => {
+        radio.addEventListener("click", function() {
+            if (this.checked && this.dataset.checked === "true") {
+                this.checked = false;
+                this.dataset.checked = "false";
+            } else {
+                radios.forEach(r => r.dataset.checked = "false");
+                this.dataset.checked = "true";
+            }
+        });
+    });
+    </script>
+    
+    </div>
+
+    <div class="submit">
+        <button class="submit_btn">Cadastrar</button>
+    </div>
+    </form>
+    <script>
+    document.getElementById("formCadastro").addEventListener("submit", function(event) {
+    
+    event.preventDefault();
+    
+    const nome = document.querySelector('input[type="text"]').value;
+    const email = document.querySelector('input[type="email"]').value;
+    const data = document.querySelector('input[type="date"]').value;
+
+    if(nome && email && data){
+        alert("Seus dados foram enviados!");
+    } else {
+        alert("Preencha todos os campos!");
+    }
+
+});
+</script>
+</div>
+</body>
+</html>
+

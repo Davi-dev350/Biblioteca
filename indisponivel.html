@@ -1,0 +1,91 @@
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagina inicial</title>
+    <link rel="stylesheet" href="inicial.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="imagens/iconesuperio.png">
+  </head>
+  <body>
+    <div class="tudo">
+      <nav class="menu-lateral">
+        <ul>
+          <li class="logo">
+            <img href="index.html" src="imagens/logo.jpeg" class="logo1" />
+          </li>
+          <li>
+            <a href="Cadastro.html">
+              <br />
+              <br />Cadastro<br />
+              <br />
+            </a>
+          </li>
+          <li>
+            <a onclick="ordenar('padrao')">
+              <br />
+              <br />Padrão<br />
+              <br />
+            </a>
+          </li>
+          <li>
+            <a onclick="ordenar('asc')">
+              <br />
+              <br />Mais antigo --&gt Mais novo<br />
+              <br />
+            </a>
+          </li>
+          <li>
+            <a onclick="ordenar('desc')">
+              <br />
+              <br />Mais novo --&gt Mais antigo<br />
+              <br />
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <div class="lado-direito">
+        <nav class="menu-superior">
+          <ul>
+            <li>
+              <a href="index.html"
+                ><img src="imagens/azul.png" class="icone" />Todos</a
+              >
+            </li>
+            <li>
+              <a href="emprestado.html"
+                ><img src="imagens/amarelo.png" class="icone" />Emprestado</a
+              >
+            </li>
+            <li>
+              <a href="disponivel.html"
+                ><img src="imagens/verde.png" class="icone" />Disponivel</a
+              >
+            </li>
+            <li>
+              <a href="indisponivel.html"
+                ><img src="imagens/nulo.png" class="icone" />Indisponível</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="area-conteudo">
+          <div class="estantes">
+            <section class="estante">
+              <h2>Prateleira 1</h2>
+              <ul id="lista-livros-1" class="lista-livros"></ul>
+            </section>
+            <section class="estante">
+              <h2>Prateleira 4</h2>
+              <ul id="lista-livros-2" class="lista-livros"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="nucleo.js"></script>
+  </body>
+</html>

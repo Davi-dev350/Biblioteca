@@ -1,0 +1,263 @@
+[{
+    "id": 1,
+    "imagem": "imagenslivros2/lord_jim_1_.webp",
+    "nome": "Lord jim",
+    "autor": "joseph conrad ",
+    "editora": "nova cultural",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 2,
+    "imagem": "imagenslivros2/odisseia.webp",
+    "nome": "A Odisseia",
+    "autor": "Homero",
+    "editora": "Abril S.A cultural e industrial",
+    "data": 1979,
+    "status": "emprestado",
+    "categoria": "clássicos"
+},{
+    "id": 3,
+    "imagem": "imagenslivros2/dom quixote.webp",
+    "nome": "O engenhoso fidalgo",
+    "autor": "Don Quixote de la mancha",
+    "editora": "Edigraf",
+    "data": 1960,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 4 ,
+    "imagem": "imagenslivros2/decamerao.webp",
+    "nome": "Decamerão",
+    "autor": " Boccaccio",
+    "editora": "Nova Cultural",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 5,
+    "imagem": "imagenslivros2/tom jones.webp",
+    "nome": "Tom jones",
+    "autor": "Henry Fielding",
+    "editora": "Nova Cultural ",
+    "data":  2003,
+    "status": "emprestado",
+    "categoria": "literatura"
+},{
+    "id": 6,
+    "imagem": "imagenslivros2/irmaoskaramazovi.webp",
+    "nome": "Os irmãos Karamazovi",
+    "autor": "Fiodor M. Dostoievski",
+    "editora": "nova cultural",
+    "data": 1995,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 7,
+    "imagem": "imagenslivros2/barca de gleyre.webp",
+    "nome": "A barca de gleyre, 2° tomo",
+    "autor": "Monteiro Lobato",
+    "editora": "Brasiliense",
+    "data": 1959,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira"
+},{
+    "id": 8,
+    "imagem": "imagenslivros2/lady barbarina.webp",
+    "nome": "Lady Barberina - A Outra Volta do Parafuso",
+    "autor": "Henry James",
+    "editora": "Nova Cultural",
+    "data": 1972,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 9,
+    "imagem": "imagenslivros2/manon lescaut.webp",
+    "nome": "Manon Lescaut",
+    "autor": "Abade Prévost ",
+    "editora": "Círculo do livro",
+    "data": 1731,
+    "status": "disponivel",
+    "categoria": "clássicos"
+},{
+    "id": 10,
+    "imagem": "imagenslivros2/o poder e a gloria.webp",
+    "nome": "O poder e a glória",
+    "autor": "Graham Greene ",
+    "editora": "Record/Altaya ",
+    "data": 1940,
+    "status": "emprestado",
+    "categoria": "literatura"
+},{
+    "id": 11,
+    "imagem": "imagenslivros2/os noivos.webp",
+    "nome": "Os Noivos",
+    "autor": "Alessandro Manzoni",
+    "editora": "Abril Cultural",
+    "data": 1827,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 12,
+    "imagem": "imagenslivros2/os morros dos ventos.webp",
+    "nome": "O Morro dos Ventos Uivantes",
+    "autor": "Emily Brontë",
+    "editora": "Abril Cultural",
+    "data": 1847,
+    "status": "emprestado",
+    "categoria": "literatura"
+},{
+    "id": 13,
+    "imagem": "imagenslivros2/anna.webp",
+    "nome": "ana karenina",
+    "autor": " tolstoi",
+    "editora": "nova cultural",
+    "data": null,
+    "status": "emprestado",
+    "categoria": "literatura"
+},{
+    "id": 14,
+    "imagem": "imagenslivros2/lusiadas.webp",
+    "nome": "Os Lusiadas",
+    "autor": "Camões",
+    "editora": "nova cultural",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "literatura-portuguesa"
+},{
+    "id": 15,
+    "imagem": "imagenslivros2/trabalhores do mar.webp",
+    "nome": "Os trabalhadores do mar",
+    "autor": "victor hugo",
+    "editora": "Nova cultural",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 16,
+    "imagem": "imagenslivros2/ateneu.webp",
+    "nome": "O Ateneu",
+    "autor": "Raul Pompeia ",
+    "editora": "Nova cultural",
+    "data": null,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira"
+},{
+    "id": 17,
+    "imagem": "imagenslivros2/oamante.webp",
+    "nome": "o Amante",
+    "autor": "Marguerite Dura",
+    "editora": "Editora Record",
+    "data": 1984,
+    "status": "disponivel",
+    "categoria": "literatura-contemporanea"
+},{
+    "id": 18,
+    "imagem": "imagenslivros2/jubiaba.webp",
+    "nome": "Jubiába",
+    "autor": "Jorge Amado",
+    "editora": "Livraria Martins",
+    "data": 1968,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira"
+},{
+    "id": 19,
+    "imagem": "imagenslivros2/gabriela cravo e canela.webp",
+    "nome": "Gabriela, Cravo e Canela",
+    "autor": "Jorge Amado",
+    "editora": "Livraria Martins",
+    "data": 1968,
+    "status": "disponivel",
+    "categoria": "literatura-brasileira"
+},{
+    "id": 20,
+    "imagem": "imagenslivros2/dom quixote.webp",
+    "nome": "Dom Quixote",
+    "autor": " Miguel de Cervantes",
+    "editora": null,
+    "data": 1968,
+    "status": "emprestado",
+    "categoria": "clássicos"
+},{
+    "id": 21,
+    "imagem": "imagenslivros2/razao.webp",
+    "nome": "Razão e Sensibilidade",
+    "autor": "Jane Austen",
+    "editora": "Editora nova cultura",
+    "data": 2002,
+    "status": "emprestado",
+    "categoria": "literatura"
+},{
+    "id": 22,
+    "imagem": "imagenslivros2/nana.webp",
+    "nome": "Naná",
+    "autor": "Émile Zola",
+    "editora": "Editora Nova Cultura ",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 23,
+    "imagem": "imagenslivros2/mulheres apaixonas.webp",
+    "nome": "Mulheres apaixonadas",
+    "autor": "D. H. Lawrence",
+    "editora": "Nova cultura",
+    "data": 2003,
+    "status": "emprestado",
+    "categoria": "literatura"
+},{
+    "id": 24,
+    "imagem": "imagenslivros2/cem.webp",
+    "nome": "Cem anos de solidão",
+    "autor": "Gabriel García Márquez",
+    "editora": "Record",
+    "data": 1967,
+    "status": "emprestado",
+    "categoria": "literatura-contemporanea"
+},{
+    "id": 25,
+    "imagem": "imagenslivros2/falecido.webp",
+    "nome": "O FALECIDO MATTIA PASCAL-SEIS PERSONAGENS A PROCURA DE UM AUTOR",
+    "autor": "Pirandello ",
+    "editora": "Editora nova cultura",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 26,
+    "imagem": "imagenslivros2/tesourocientifico.webp",
+    "nome": "Tesouro científico",
+    "autor": "Gilberto Galvão",
+    "editora": "Editora IRACEMA",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "ciencia"
+},{
+    "id": 27,
+    "imagem": "imagenslivros2/sertoes.webp",
+    "nome": "Os Sertões",
+    "autor": "EUCLIDES DA CUNHA",
+    "editora": "Nova Cultura",
+    "data": 2002,
+    "status": "emprestado",
+    "categoria": "literatura-brasileira"
+},{
+    "id": 28,
+    "imagem": "imagenslivros2/tres mosqueteiros.webp",
+    "nome": "Os Três Mosqueteiros",
+    "autor": "ALEXANDRE DUMAS",
+    "editora": "Abril Cultural",
+    "data": 1971,
+    "status": "disponivel",
+    "categoria": "aventura"
+},{
+    "id": 29,
+    "imagem": "imagenslivros2/grande hotel.webp",
+    "nome": "Grande Hotel",
+    "autor": "VICKI BAUM ",
+    "editora": "Circulo do Livro",
+    "data": 1976,
+    "status": "disponivel",
+    "categoria": "literatura"
+}
+]

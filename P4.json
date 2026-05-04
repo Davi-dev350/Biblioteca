@@ -1,0 +1,578 @@
+[{
+    "id": 1,
+    "imagem": "imagenslivros/solid-code.webp",
+    "nome": "Solid Code",
+    "autor": "Donis Marshall and John Bruno",
+    "editora": "Microsoft Press",
+    "data": 2008,
+    "status": "emprestado",
+    "categoria": "programacao"
+},{
+    "id": 2,
+    "imagem": "imagenslivros/comofuncionamasredes.webp",
+    "nome": "Como funcionam as redes",
+    "autor": "Frank J. Derfler Jr. e Lés Fre",
+    "editora": "Quark",
+    "data": 1993,
+    "status": "disponivel",
+    "categoria": "redes"
+},{
+    "id": 3,
+    "imagem": "imagenslivros/comofuncionaocomputador.webp",
+    "nome": "Como funciona o computador",
+    "autor": "Ron White",
+    "editora": "Quark",
+    "data": 1993,
+    "status": "disponivel",
+    "categoria": "hardware"
+},{
+    "id": 4,
+    "imagem": "imagenslivros/manutençãodecomputadores.png",
+    "nome": "Manutenção de computadores",
+    "autor": "Renato Rodrigues Paixão",
+    "editora": "Érica e Saraiva",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "hardware"
+},{
+    "id": 5,
+    "imagem": "imagenslivros/guiaderefcss.jpg",
+    "nome": "Guia de referência CSS",
+    "autor": "Comitê gestor da internet no Brasil - CGI.br",
+    "editora": "NIC BR",
+    "data": 2009,
+    "status": "indisponivel",
+    "categoria": "web"
+},{
+    "id": 6,
+    "imagem": "imagenslivros/programaçãodecomputadores.png",
+    "nome": "Programação de Computadores",
+    "autor": "Ralfe Della Croce Filho e Carlos Eduardo Ribeiro",
+    "editora": "Fundação Padre Anchieta",
+    "data": 2010,
+    "status": "indisponivel",
+    "categoria": "programacao"
+},{
+    "id": 7,
+    "imagem": "imagenslivros/programadolivrostexto.jpg",
+    "nome": "Programa do livro-texto",
+    "autor": "Francis Berenguer Machado e Luiz Paulo Maia",
+    "editora": "Anhanguera Educacional, GEN e LTC",
+    "data": 2007,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 8,
+    "imagem": "imagenslivros/sucedingwithagile.jpg",
+    "nome": "Succeeding with Agile",
+    "autor": "Mike Cohn",
+    "editora": "Addison-Wesley",
+    "data": 2010,
+    "status": "emprestado",
+    "categoria": "metodologia"
+},{
+    "id": 9,
+    "imagem": "imagenslivros/specificationexample.jpg",
+    "nome": "Specification by Example",
+    "autor": "Gojko Adzic",
+    "editora": "Manning",
+    "data": 2011,
+    "status": "disponivel",
+    "categoria": "metodologia"
+},{
+    "id": 10,
+    "imagem": "imagenslivros/terminologiaxp.jpg",
+    "nome": "Terminologia Básica Windows XP",
+    "autor": "Mário Gomes da Silva",
+    "editora": "Érica",
+    "data": 2008,
+    "status": "disponivel",
+    "categoria": "sistemas-operacionais"
+},{
+    "id": 11,
+    "imagem": "imagenslivros/understandingSCA.jpg",
+    "nome": "Understanding SCA",
+    "autor": "Jim Marino e Michael Roeley",
+    "editora": "Independent Technology Guides",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "arquitetura"
+},{
+    "id": 12,
+    "imagem": "imagenslivros/diabocoxo.jpg",
+    "nome": "Diabo Coxo",
+    "autor": "Adolpho José Melfi",
+    "editora": "Fac-Símile",
+    "data": 1865,
+    "status": "disponivel",
+    "categoria": "literatura"
+},{
+    "id": 13,
+    "imagem": "imagenslivros/websecurity.jpg",
+    "nome": "Web Services: Security",
+    "autor": "Mark O'Neill",
+    "editora": "Osborne",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "seguranca"
+},{
+    "id": 14,
+    "imagem": "imagenslivros/programingperl.jpg",
+    "nome": "Programação Perl",
+    "autor": "Larry Wall, Tom Christiansen e Jon Orwant",
+    "editora": "Campus",
+    "data": 2001,
+    "status": "emprestado",
+    "categoria": "programacao"
+},{
+    "id": 15,
+    "imagem": "imagenslivros/",
+    "nome": "Sistemas ERP no Brasil - Teoria e Casos",
+    "autor": "Cesar Alexandre de Souza e Amarolinda Zanela Saccol",
+    "editora": "Atlas",
+    "data": 2008,
+    "status": "disponivel",
+    "categoria": "gestao"
+},{
+    "id": 16,
+    "imagem": "imagenslivros/",
+    "nome": "JavaScript Remoto",
+    "autor": "Ben Vinegar e Antón Kovalyov",
+    "editora": "Manning e Novatec",
+    "data": 2013,
+    "status": "disponivel",
+    "categoria": "web"
+},{
+    "id": 17,
+    "imagem": "imagenslivros/",
+    "nome": "Eloquent Ruby",
+    "autor": "Russ Olsen",
+    "editora": "Addison-Wesley",
+    "data": 2011,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 18,
+    "imagem": "imagenslivros/",
+    "nome": "Test-Driven Development",
+    "autor": "Kent Beck",
+    "editora": "Addison-Wesley",
+    "data": 2011,
+    "status": "disponivel",
+    "categoria": "metodologia"
+},{
+    "id": 19,
+    "imagem": "imagenslivros/",
+    "nome": "Sistemas ERP no Brasil - Teoria e Casos (vol. 2)",
+    "autor": "Cesar Alexandre de Souza e Amarolinda Zanela Saccol",
+    "editora": "Atlas",
+    "data": 2003,
+    "status": "disponivel",
+    "categoria": "gestao"
+},{
+    "id": 20,
+    "imagem": "imagenslivros/",
+    "nome": "OCM Java EE 6 Enterprise Architect Exam Guide",
+    "autor": "Paul R. Allen e Joseph J. Bambara",
+    "editora": "Oracle Press",
+    "data": 2014,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 21,
+    "imagem": "imagenslivros/",
+    "nome": "Administração de Redes Linux",
+    "autor": "João Paulo de Lima",
+    "editora": "Editora Terra",
+    "data": 2003,
+    "status": "emprestado",
+    "categoria": "redes"
+},{
+    "id": 22,
+    "imagem": "imagenslivros/",
+    "nome": "Rails Antipatterns",
+    "autor": "Chad Pytel e Tammer Saleh",
+    "editora": "Pearson",
+    "data": 2011,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 23,
+    "imagem": "imagenslivros/",
+    "nome": "Photoshop 5 Técnicas Artísticas",
+    "autor": "Lígia Bugay",
+    "editora": "Visual Books",
+    "data": 1999,
+    "status": "disponivel",
+    "categoria": "design"
+},{
+    "id": 24,
+    "imagem": "imagenslivros/",
+    "nome": "The Pragmatic Programmer",
+    "autor": "Andrew Hunt e David Thomas",
+    "editora": "Addison-Wesley",
+    "data": 2000,
+    "status": "disponivel",
+    "categoria": "metodologia"
+},{
+    "id": 25,
+    "imagem": "imagenslivros/",
+    "nome": "Integração de Dados na Prática",
+    "autor": "Rodrigo Ribeiro Gonçalves",
+    "editora": "Editora Érica",
+    "data": 2012,
+    "status": "emprestado",
+    "categoria": "banco-de-dados"
+},{
+    "id": 26,
+    "imagem": "imagenslivros/",
+    "nome": "Criação de Sites em PHP",
+    "autor": "Edson J.R. Lobo",
+    "editora": "Digerati Books",
+    "data": 2007,
+    "status": "disponivel",
+    "categoria": "web"
+},{
+    "id": 27,
+    "imagem": "imagenslivros/",
+    "nome": "Certificação Linux",
+    "autor": "Uirá Ribeiro",
+    "editora": "Axcel Books",
+    "data": 2004,
+    "status": "disponivel",
+    "categoria": "sistemas-operacionais"
+},{
+    "id": 28,
+    "imagem": "imagenslivros/",
+    "nome": "Automação e Instrumentação Industrial com Arduino",
+    "autor": "Sergio Luiz Stevan Jr. e Rodrigo Adamshuk Silva",
+    "editora": "Editora Érica",
+    "data": 2015,
+    "status": "disponivel",
+    "categoria": "hardware"
+},{
+    "id": 29,
+    "imagem": "imagenslivros/",
+    "nome": "Test-Driven Development",
+    "autor": "Mauricio Aniche",
+    "editora": "Casa do Código",
+    "data": 2012,
+    "status": "disponivel",
+    "categoria": "metodologia"
+},{
+    "id": 30,
+    "imagem": "imagenslivros/",
+    "nome": "Programming in Scala",
+    "autor": "Martin Odersky, Lex Spoon e Bill Venners",
+    "editora": "Artima",
+    "data": 2008,
+    "status": "emprestado",
+    "categoria": "programacao"
+},{
+    "id": 31,
+    "imagem": "imagenslivros/",
+    "nome": "Análise Estruturada de Sistemas",
+    "autor": "Chris Gane e Trish Sarson",
+    "editora": "Livros Técnicos e Científicos Editora",
+    "data": 1984,
+    "status": "disponivel",
+    "categoria": "arquitetura"
+},{
+    "id": 32,
+    "imagem": "imagenslivros/",
+    "nome": "Sistemas de Informações Gerenciais na Atualidade",
+    "autor": "Marco Antônio Masoller Eleutério",
+    "editora": "Editora Intersaberes",
+    "data": 2015,
+    "status": "disponivel",
+    "categoria": "gestao"
+},{
+    "id": 33,
+    "imagem": "imagenslivros/",
+    "nome": "Lógica de Programação",
+    "autor": "Alice M. Kotani, Reginaldo L. Souza e Waldir Ucci",
+    "editora": "Érica",
+    "data": null,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 34,
+    "imagem": "imagenslivros/",
+    "nome": "Segurança e Medicina do Trabalho",
+    "autor": "CLT",
+    "editora": "Editora Saraiva",
+    "data": 1977,
+    "status": "emprestado",
+    "categoria": "gestao"
+},{
+    "id": 35,
+    "imagem": "imagenslivros/",
+    "nome": "Desenvolvimento de Games",
+    "autor": "Jeannie Novak",
+    "editora": "Cengage Learning",
+    "data": 2011,
+    "status": "emprestado",
+    "categoria": "programacao"
+},{
+    "id": 36,
+    "imagem": "imagenslivros/",
+    "nome": "Sistemas Operacionais",
+    "autor": "Rômulo Silva de Oliveira, Alexandre da Silva Carissimi e Simão Sireneo Toscani",
+    "editora": "Bookman",
+    "data": 1999,
+    "status": "disponivel",
+    "categoria": "sistemas-operacionais"
+},{
+    "id": 37,
+    "imagem": "imagenslivros/",
+    "nome": "Core Security Patterns",
+    "autor": "Christopher Steel, Ramesh Nagappan e Ray Lai",
+    "editora": "Sun Microsystems",
+    "data": 2006,
+    "status": "disponivel",
+    "categoria": "seguranca"
+},{
+    "id": 38,
+    "imagem": "imagenslivros/",
+    "nome": "Excel Automação para Usuários",
+    "autor": "Ivete Rennó Costa",
+    "editora": "Saraiva",
+    "data": 2002,
+    "status": "emprestado",
+    "categoria": "ferramentas"
+},{
+    "id": 39,
+    "imagem": "imagenslivros/",
+    "nome": "Criando Páginas Web com CSS",
+    "autor": "Cameron Moll e Simon Collison",
+    "editora": "Pearson",
+    "data": 2002,
+    "status": "disponivel",
+    "categoria": "web"
+},{
+    "id": 40,
+    "imagem": "imagenslivros/",
+    "nome": "Seven Languages in Seven Weeks",
+    "autor": "Bruce A. Tate",
+    "editora": "The Pragmatic Programmers",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 41,
+    "imagem": "imagenslivros/",
+    "nome": "Sobrevivendo nas Redes: Guia do Cidadão",
+    "autor": "Bernardo Sorj e companhia",
+    "editora": "Moderna e Fundação Santillana",
+    "data": 2018,
+    "status": "emprestado",
+    "categoria": "redes"
+},{
+    "id": 42,
+    "imagem": "",
+    "nome": "Sistemas e Métodos",
+    "autor": "Maria Esmeralda Ballesteros Alvarez",
+    "editora": "Atlas S.A",
+    "data": 2008,
+    "status": "emprestado",
+    "categoria": ""
+},{
+    "id": 43,
+    "imagem": "imagenslivros/php-mysql-comercio-eletronico.webp",
+    "nome": "Faça um Site Orientado por Projeto PHP 5.2 com MySQL 5.0 - Comércio Eletrônico",
+    "autor": "Carlos A. J. Oliveiro",
+    "editora": "Érica",
+    "data": 2010,
+    "status": "disponivel",  
+    "categoria": "programacao"
+},{
+    "id": 44,
+    "imagem": "imagenslivros/",
+    "nome": "",
+    "autor": "",
+    "editora": "",
+    "data":null,
+    "status": "",
+    "categoria": ""
+},{
+    "id": 44,
+    "imagem": "imagenslivros/code-complete.webp",
+    "nome": "Code Complete",
+    "autor": "Steve McConnell",
+    "editora": "Microsoft Press",
+    "data": 2004,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 45,
+    "imagem": "imagenslivros/asp-net.webp",
+    "nome": "ASP.NET",
+    "autor": "Bastian Pieter Marinus Eilderom e José Cícero dos Santos",
+    "editora": "Editora Érica",
+    "data": 2005,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 46,
+    "imagem": "imagenslivros/beautiful-architecture.webp",
+    "nome": "Beautiful Architecture",
+    "autor": "Mary Treseler",
+    "editora": "O'Reilly",
+    "data": 2009,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 47,
+    "imagem": "imagenslivros/guia-sites.webp",
+    "nome": "Guia de Orientação e Desenvolvimento de Sites",
+    "autor": "José Augusto e Suely Alves",
+    "editora": "Saraiva",
+    "data": 2016,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 48,
+    "imagem": "imagenslivros/organizacao-computadores.webp",
+    "nome": "Introdução à Organização de Computadores (5ª Edição)",
+    "autor": "Mário A. Monteiro",
+    "editora": "LTC",
+    "data": 2007,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 49,
+    "imagem": "imagenslivros/informatica-vol3-1.webp",
+    "nome": "Informática Vol. 3: Análise e Gerenciamento de Dados",
+    "autor": "Gustavo Dibbern Piva e Wilson José de Oliveira",
+    "editora": "Centro Paula Souza",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 50,
+    "imagem": "imagenslivros/informatica-vol3-2.webp",
+    "nome": "Informática Vol. 3: Análise e Gerenciamento de Dados (2º exemplar)",
+    "autor": "Gustavo Dibbern Piva e Wilson José de Oliveira",
+    "editora": "Centro Paula Souza",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 51,
+    "imagem": "imagenslivros/informatica-vol2.webp",
+    "nome": "Informática Vol. 2: Redes e Manutenção de Computadores",
+    "autor": "Evaldo Fernandes Réu Júnior",
+    "editora": "Centro Paula Souza",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "redes"
+},{
+    "id": 52,
+    "imagem": "imagenslivros/informatica-vol1-parte2.webp",
+    "nome": "Informática Vol. 1: Sistemas Operacionais e Softwares Aplicativos - Parte 2",
+    "autor": "Luciene Cavalcanti Rodrigues e João Paulo Lemos Escola",
+    "editora": "Centro Paula Souza",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 53,
+    "imagem": "imagenslivros/informatica-vol1-parte1-1.webp",
+    "nome": "Informática Vol. 1: Sistemas Operacionais e Softwares Aplicativos - Parte 1",
+    "autor": "Luciene Cavalcanti Rodrigues e João Paulo Lemos Escola",
+    "editora": "Centro Paula Souza",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 54,
+    "imagem": "imagenslivros/informatica-vol1-parte1-2.webp",
+    "nome": "Informática Vol. 1: Sistemas Operacionais e Softwares Aplicativos - Parte 1 (2º exemplar)",
+    "autor": "Luciene Cavalcanti Rodrigues e João Paulo Lemos Escola",
+    "editora": "Centro Paula Souza",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 55,
+    "imagem": "imagenslivros/computer-networks.webp",
+    "nome": "Computer Networks (Third Edition)",
+    "autor": "Andrew S. Tanenbaum",
+    "editora": "Pearson",
+    "data": 1996,
+    "status": "disponivel",
+    "categoria": "redes"
+},{
+    "id": 56,
+    "imagem": "imagenslivros/java-ee.webp",
+    "nome": "Java EE 6 with GlassFish 3 Application Server",
+    "autor": "David Heffelfinger",
+    "editora": "Team Leader",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 57,
+    "imagem": "imagenslivros/office-2016.webp",
+    "nome": "Office 2016 para Aprendizagem Comercial",
+    "autor": "Richard Martelli e Najet M. K. Iskandar",
+    "editora": "Senac São Paulo",
+    "data": 2016,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 58,
+    "imagem": "imagenslivros/informatica-xp-completo.webp",
+    "nome": "Informática Excel XP - Access XP - PowerPoint XP",
+    "autor": "Mário Gomes da Silva",
+    "editora": "Érica Ltda.",
+    "data": 2006,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 59,
+    "imagem": "imagenslivros/informatica-xp-basico.webp",
+    "nome": "Informática Terminologia Básica Windows XP - Word XP",
+    "autor": "Mário Gomes da Silva",
+    "editora": "Érica Ltda.",
+    "data": 2005,
+    "status": "disponivel",
+    "categoria": "tecnologia"
+},{
+    "id": 60,
+    "imagem": "imagenslivros/linguagem-c.webp",
+    "nome": "Treinamento em Linguagem C",
+    "autor": "Victoriane Viviane Mizrahi",
+    "editora": "Pearson",
+    "data": 2013,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 61,
+    "imagem": "imagenslivros/growing-oo.webp",
+    "nome": "Growing Object-Oriented Software, Guided by Tests",
+    "autor": "Steve Freeman e Nat Pryce",
+    "editora": "Pearson Education",
+    "data": 2010,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 62,
+    "imagem": "imagenslivros/restful-web-services.webp",
+    "nome": "RESTful Web Services",
+    "autor": "Leonard Richardson e Sam Ruby",
+    "editora": "O'Reilly",
+    "data": 2007,
+    "status": "disponivel",
+    "categoria": "programacao"
+},{
+    "id": 63,
+    "imagem": "imagenslivros/professional-software-development.webp",
+    "nome": "Professional Software Development",
+    "autor": "Steve McConnell",
+    "editora": "Addison-Wesley",
+    "data": 2004,
+    "status": "disponivel",
+    "categoria": "programacao"
+}
+]

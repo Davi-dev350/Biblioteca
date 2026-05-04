@@ -1,0 +1,101 @@
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pagina inicial</title>
+    <link rel="stylesheet" href="inicial.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="imagens/iconesuperio.png">
+  </head>
+  <body>
+    <!-- a classe tudo define um limite de tala para os elementos internos organizados em tabelas (não me pergunte porque eu não usei o proprio body LOL) -->
+    <div class="tudo">
+      <!-- o menu lateral é uma UL que possui suas divisões em LI que são organizadas no css, ele deve ficar antes do menu superior para que não de erro de um ficar sobre o outro -->
+      <nav class="menu-lateral">
+        <ul>
+          <li class="logo">
+            <img href="index.html" src="imagens/logo.jpeg" class="logo1" />
+          </li>
+          <li>
+            <a href="Cadastro.html">
+              <br />
+              <br />Cadastro<br/>
+              <br />
+            </a>
+          </li>
+          <li>
+            <a onclick="ordenar('padrao')">
+              <br />
+              <br />Padrão<br />
+              <br />
+            </a>
+          </li>
+          <li>
+            <a onclick="ordenar('asc')">
+              <br />
+              <br />Mais antigo --&gt Mais novo<br />
+              <br />
+            </a>
+          </li>
+          <li>
+            <a onclick="ordenar('desc')">
+              <br />
+              <br />Mais novo --&gt Mais antigo<br />
+              <br />
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <!-- essa div lado-direito, serve para no cess impedir que o menu superior pule para cima do menu lateral (só uma perucaução mesmo porque de problema em uma das rodagens) -->
+      <div class="lado-direito">
+        <!-- aqui está o menu superior, imporante atentar que em cada pagina o a imagem nulo fica no respectivos selecionado, exemplo a pagina inicial tem todos, logo todos vai estar cinza e assi por diante -->
+        <nav class="menu-superior">
+          <ul>
+            <li>
+              <a href="index.html"
+                ><img src="imagens/nulo.png" class="icone" />Todos</a
+              >
+            </li>
+            <li>
+              <a href="emprestado.html"
+                ><img src="imagens/amarelo.png" class="icone" />Emprestado</a
+              >
+            </li>
+            <li>
+              <a href="disponivel.html"
+                ><img src="imagens/verde.png" class="icone" />Disponivel</a
+              >
+            </li>
+            <li>
+              <a href="indisponivel.html"
+                ><img src="imagens/vermelho.png" class="icone" />Indisponível</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <!-- essa div area-conteudo serve para não causar conflito com a classe tdodo e fazer a lista de livros se comportar bem -->
+        <div class="area-conteudo">
+          <div class="estantes">
+            <section class="estante">
+              <h2>Prateleira 1</h2>
+              <ul id="lista-livros-1" class="lista-livros"></ul>
+            </section>
+            <section class="estante">
+              <h2>Prateleira 4</h2>
+              <ul id="lista-livros-2" class="lista-livros"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="nucleo.js"></script>
+  </body>
+</html>
+<!-- detalhes: eu optei por usar li's pois fica mais simples de programar evitando varias div's, fica mais facíl para que no js eu crie o escript de transformar 
+ o banco de dados no aqruivo json em uma lista de livros e por ultimo, as li's já possuem regras de formatação que diminuem o quanto de codigo que eu ia precisar 
+ escrever, tipo não ter que escrever um codigo para o texto não sair do espaço pré determinado -->
+
+ 
